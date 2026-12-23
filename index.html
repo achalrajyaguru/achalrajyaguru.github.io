@@ -6,26 +6,20 @@
 <title>Achal Rajyaguru · Data Engineer</title>
 <meta name="description" content="Achal Rajyaguru is a data engineer in Toronto with three years of full-stack and backend engineering behind him.">
 <meta property="og:title" content="Achal Rajyaguru · Data Engineer">
-<meta property="og:description" content="Data engineer in Toronto. Three years of full-stack and backend engineering. SQL, Python, AWS, Terraform certified. Canadian PR, no sponsorship required.">
+<meta property="og:description" content="Data engineer in Toronto. Three years of full-stack and backend engineering. SQL, Python, AWS, Terraform certified. Authorized to work in Canada, no sponsorship required.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#e4e2dc" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161614" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23141414'/%3E%3Cellipse cx='50' cy='52' rx='36' ry='30' fill='none' stroke='%23f5e663' stroke-width='9' transform='rotate(-8 50 52)'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232747c9'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='64' font-weight='700' text-anchor='middle' fill='%23ffffff'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /*
-   * The page is set like a newspaper jobs section: newsprint, black ink,
-   * condensed headline type on reversed-out bars, and one highlighter yellow
-   * that only ever marks what a recruiter should notice.
-   * Fonts are self-hosted so the page makes no third-party requests.
+   * Laid out like a well-set resume: section names in the left margin,
+   * the facts on the right, so a recruiter can scan straight down.
+   * Source Serif 4 carries the name and headings; body text is the
+   * system sans for quick reading. One cobalt accent marks actions and
+   * what's current. The font is self-hosted, so no third-party requests.
    */
-  @font-face {
-    font-family: "Anybody";
-    src: url("assets/fonts/anybody-latin.woff2") format("woff2");
-    font-weight: 100 900;
-    font-stretch: 50% 150%;
-    font-display: swap;
-  }
   @font-face {
     font-family: "Source Serif 4";
     src: url("assets/fonts/source-serif-4-latin.woff2") format("woff2");
@@ -34,26 +28,32 @@
   }
 
   :root {
-    --paper: #e4e2dc;
-    --ink: #141414;
-    --ink-soft: #3d3d39;
-    --ink-faint: #66665f;
-    --rule: #141414;
-    --mark: #f5e663;
-    --mark-ink: #141414;
-    --bar-ink: #e4e2dc;
-    --head: "Anybody", "Arial Narrow", sans-serif;
-    --body: "Source Serif 4", Georgia, serif;
+    --paper: #faf9f6;
+    --raised: #ffffff;
+    --ink: #15171a;
+    --ink-soft: #464a51;
+    --ink-faint: #676b73;
+    --line: #e3e0d8;
+    --line-strong: #c9c5bb;
+    --accent: #2747c9;
+    --accent-ink: #ffffff;
+    --accent-tint: #eef1fc;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
-    /* The same page under a desk lamp: dark stock, pale ink, the highlighter unchanged. */
     :root {
-      --paper: #161614;
-      --ink: #ebe9e2;
-      --ink-soft: #c4c2ba;
-      --ink-faint: #9a988f;
-      --rule: #ebe9e2;
-      --bar-ink: #161614;
+      --paper: #121316;
+      --raised: #181a1e;
+      --ink: #ecebe7;
+      --ink-soft: #c3c4c7;
+      --ink-faint: #9c9ea3;
+      --line: #2a2d32;
+      --line-strong: #3b3f46;
+      --accent: #9fb2ff;
+      --accent-ink: #10131c;
+      --accent-tint: #1b2135;
       color-scheme: dark;
     }
   }
@@ -63,369 +63,351 @@
   body {
     background: var(--paper);
     color: var(--ink);
-    font-family: var(--body);
-    font-size: 17px;
-    line-height: 1.55;
+    font: 400 17px/1.6 var(--sans);
     -webkit-font-smoothing: antialiased;
     font-variant-numeric: tabular-nums;
   }
-  ::selection { background: var(--mark); color: var(--mark-ink); }
-  a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
-  a:hover { text-decoration-thickness: 2px; }
-  :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 7px var(--mark); }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+  a { color: inherit; text-decoration-color: var(--line-strong); text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-color: currentColor; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
 
-  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
-  .head { font-family: var(--head); text-transform: uppercase; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 12px; z-index: 50; background: var(--raised); padding: 8px 12px; }
 
-  /* ---------- Masthead ---------- */
+  /* ---------- Header ---------- */
   header {
     position: sticky; top: 0; z-index: 20;
-    background: var(--paper);
-    border-bottom: 4px solid var(--rule);
+    background: color-mix(in srgb, var(--paper) 92%, transparent);
+    backdrop-filter: saturate(1.4) blur(10px);
+    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    border-bottom: 1px solid var(--line);
   }
   .mast { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 64px; }
-  .monogram {
-    font-family: var(--head); font-stretch: 60%; font-weight: 900; font-size: 34px;
-    text-decoration: none; letter-spacing: -0.01em; line-height: 1;
-  }
-  nav ul { display: flex; gap: 24px; list-style: none; align-items: center; }
-  nav a {
-    font-family: var(--head); font-stretch: 80%; font-weight: 700; font-size: 15px;
-    text-transform: uppercase; text-decoration: none; letter-spacing: 0.02em;
-  }
-  nav a:hover { text-decoration: underline; }
-  .nav-resume { border: 3px solid var(--rule); padding: 5px 12px; }
-  .nav-resume:hover { background: var(--ink); color: var(--paper); text-decoration: none; }
+  .monogram { font: 700 26px/1 var(--serif); text-decoration: none; letter-spacing: -0.02em; }
+  .monogram span { color: var(--accent); }
+  nav ul { display: flex; gap: 28px; list-style: none; align-items: center; }
+  nav a { font-size: 15px; font-weight: 500; text-decoration: none; color: var(--ink-soft); }
+  nav a:hover { color: var(--ink); }
 
-  /* ---------- Section bars ---------- */
-  .bar {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap;
-    background: var(--ink); color: var(--bar-ink);
-    padding: 6px 14px 4px;
-    margin-bottom: 26px;
-  }
-  .bar h2 {
-    font-family: var(--head); font-stretch: 70%; font-weight: 900; font-size: clamp(26px, 3.4vw, 34px);
-    text-transform: uppercase; line-height: 1.1; letter-spacing: 0;
-  }
-  .bar small { font-family: var(--head); font-stretch: 100%; font-weight: 600; font-size: 14px; }
-  section { padding: 56px 0 8px; scroll-margin-top: 72px; }
-
-  /* ---------- The ad (first viewport) ---------- */
-  .front { padding-top: 22px; }
-  .front-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) minmax(0, 1fr); gap: 30px; align-items: start; }
-  .ad { position: relative; border: 5px solid var(--rule); padding: 26px 28px 28px; }
-  .ad .cat { font-family: var(--head); font-stretch: 80%; font-weight: 800; font-size: 15px; text-transform: uppercase; letter-spacing: 0.04em; }
-  .ad h1 {
-    font-family: var(--head); font-stretch: 55%; font-weight: 900;
-    font-size: clamp(64px, 7.4vw, 108px); line-height: 0.86; text-transform: uppercase;
-    letter-spacing: -0.01em; margin: 12px 0 14px;
-  }
-  .ad .role { font-family: var(--head); font-stretch: 90%; font-weight: 800; font-size: clamp(21px, 2.2vw, 27px); text-transform: uppercase; line-height: 1.15; }
-  .ad .lede { font-size: 18px; margin-top: 14px; max-width: 58ch; }
-  .ad .lede strong { font-weight: 600; }
-  .ad .facts { font-family: var(--head); font-stretch: 85%; font-weight: 700; font-size: 14.5px; text-transform: uppercase; margin-top: 14px; line-height: 1.6; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
   .btn {
-    display: inline-block; font-family: var(--head); font-stretch: 90%; font-weight: 800; font-size: 16px;
-    text-transform: uppercase; text-decoration: none; padding: 12px 18px;
-    background: var(--ink); color: var(--paper); border: 3px solid var(--rule);
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 600 15px/1 var(--sans); text-decoration: none;
+    padding: 13px 20px; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent);
+    transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
-  .btn:hover { background: var(--mark); color: var(--mark-ink); border-color: var(--mark-ink); text-decoration: none; }
-  .btn-line { background: transparent; color: var(--ink); text-transform: none; }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--accent) 70%, transparent); }
+  .btn svg { width: 16px; height: 16px; }
+  .btn-quiet { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+  .btn-quiet:hover { border-color: var(--ink); box-shadow: none; }
+  nav .btn { padding: 9px 16px; font-size: 14px; color: var(--accent-ink); }
+  nav .btn:hover { color: var(--accent-ink); }
 
-  /* The highlighter ring: drawn once around the ad, as if a recruiter circled it. */
-  .ring { position: absolute; inset: -30px -24px; width: calc(100% + 48px); height: calc(100% + 60px); pointer-events: none; overflow: visible; }
-  .ring path { fill: none; stroke: var(--mark); stroke-width: 10; stroke-linecap: round; mix-blend-mode: multiply; vector-effect: non-scaling-stroke; }
-  @media (prefers-color-scheme: dark) { .ring path { mix-blend-mode: normal; opacity: 0.85; } }
+  /* ---------- Intro ---------- */
+  .intro { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 64px; align-items: end; padding: 96px 0 72px; }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--ink-soft); margin-bottom: 22px; }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #23a26d; box-shadow: 0 0 0 4px color-mix(in srgb, #23a26d 22%, transparent); }
+  h1 { font: 600 clamp(52px, 8vw, 96px)/0.98 var(--serif); letter-spacing: -0.035em; text-wrap: balance; }
+  .role { font: 400 clamp(22px, 2.4vw, 28px)/1.3 var(--serif); color: var(--ink-soft); margin-top: 18px; letter-spacing: -0.01em; }
+  .lede { font-size: 18px; color: var(--ink-soft); margin-top: 22px; max-width: 56ch; }
+  .lede strong { color: var(--ink); font-weight: 600; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
-  /* ---------- Listings (projects) ---------- */
-  .listing { border-top: 3px solid var(--rule); padding: 12px 0 18px; }
-  .listing .kind { font-family: var(--head); font-stretch: 80%; font-weight: 700; font-size: 12.5px; text-transform: uppercase; color: var(--ink-faint); display: flex; justify-content: space-between; gap: 8px; }
-  .listing h3 { font-family: var(--head); font-stretch: 70%; font-weight: 900; font-size: 25px; text-transform: uppercase; line-height: 1; margin: 6px 0 8px; }
-  .listing .outcome { font-weight: 600; font-size: 16.5px; line-height: 1.4; }
-  .listing p { font-size: 15.5px; line-height: 1.5; color: var(--ink-soft); margin-top: 6px; }
-  .listing .stack { font-family: var(--head); font-stretch: 85%; font-weight: 700; font-size: 12.5px; text-transform: uppercase; margin-top: 8px; }
-  .listing .note { font-style: italic; font-size: 14px; color: var(--ink-faint); margin-top: 2px; }
-  .listing.current .kind span:last-child { background: var(--mark); color: var(--mark-ink); padding: 0 5px; }
+  /* The facts a recruiter checks first, in one ruled panel. */
+  .facts { background: var(--raised); border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px; box-shadow: 0 1px 2px rgba(20, 20, 30, 0.04), 0 12px 32px -20px rgba(20, 20, 30, 0.18); }
+  .facts div { display: grid; grid-template-columns: 112px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .facts div:first-child { border-top: 0; }
+  .facts dt { font-size: 13px; color: var(--ink-faint); padding-top: 2px; }
+  .facts dd { font-size: 15px; font-weight: 500; line-height: 1.45; }
+
+  /* ---------- Sections: name in the margin, content beside it ---------- */
+  section { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; padding: 72px 0; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
+  .side { align-self: start; position: sticky; top: 96px; }
+  .side h2 { font: 600 26px/1.15 var(--serif); letter-spacing: -0.02em; }
+  .side p { font-size: 14px; color: var(--ink-faint); margin-top: 8px; }
+  .side a { color: var(--ink-soft); }
+
+  /* ---------- Selected work ---------- */
+  .work, .repos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+  .project { padding: 0 0 36px; }
+  .project:nth-child(n + 3) { border-top: 1px solid var(--line); padding-top: 32px; }
+  .project-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: var(--ink-faint); }
+  .tag { font-size: 12.5px; font-weight: 600; line-height: 1.5; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line-strong); color: var(--ink-soft); white-space: nowrap; }
+  .tag.now { background: var(--accent-tint); border-color: transparent; color: var(--accent); }
+  .project h3 { font: 600 25px/1.15 var(--serif); letter-spacing: -0.015em; margin: 10px 0; text-wrap: balance; }
+  .outcome { font-size: 17px; font-weight: 600; line-height: 1.45; }
+  .desc { font-size: 15.5px; color: var(--ink-soft); margin-top: 10px; }
+  .meta { font-size: 13.5px; color: var(--ink-faint); margin-top: 14px; }
+  .meta b { font-weight: 600; color: var(--ink-soft); }
+  .repos h3 a { text-decoration: none; }
+  .repos h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+  .repos h3 svg { width: 16px; height: 16px; margin-left: 6px; vertical-align: 1px; color: var(--ink-faint); }
 
   /* ---------- Career path ---------- */
-  .path { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border: 3px solid var(--rule); }
-  .stage { padding: 20px 22px 22px; }
-  .stage + .stage { border-left: 3px solid var(--rule); }
-  .stage time { font-family: var(--head); font-stretch: 85%; font-weight: 800; font-size: 14px; }
-  .stage h3 { font-family: var(--head); font-stretch: 70%; font-weight: 900; font-size: 28px; text-transform: uppercase; line-height: 1; margin: 6px 0 10px; }
-  .stage p { font-size: 15.5px; color: var(--ink-soft); }
-  .stage .edu p + p { margin-top: 8px; }
-  .stage .edu b { display: block; font-weight: 600; color: var(--ink); }
-  .stage.now { background: var(--mark); color: var(--mark-ink); }
-  .stage.now p { color: var(--mark-ink); }
+  .path { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; list-style: none; }
+  .stage { border: 1px solid var(--line); border-radius: 14px; padding: 22px 22px 24px; background: var(--raised); }
+  .stage time { font-size: 13px; font-weight: 600; color: var(--ink-faint); }
+  .stage h3 { font: 600 22px/1.2 var(--serif); letter-spacing: -0.01em; margin: 6px 0 10px; }
+  .stage p { font-size: 15px; color: var(--ink-soft); }
+  .stage p + p { margin-top: 10px; }
+  .stage b { display: block; font-weight: 600; color: var(--ink); }
+  .stage.now { background: var(--accent-tint); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+  .stage.now time { color: var(--accent); }
 
-  /* ---------- Skills as listing lines ---------- */
-  .skills { list-style: none; columns: 2; column-gap: 40px; column-rule: 1px solid var(--rule); }
-  .skills li { break-inside: avoid; padding: 0 0 18px; }
-  .skills h3 { font-family: var(--head); font-stretch: 75%; font-weight: 900; font-size: 22px; text-transform: uppercase; line-height: 1.1; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-  .level { font-family: var(--head); font-stretch: 90%; font-weight: 700; font-size: 12px; border: 2px solid var(--rule); padding: 0 6px; line-height: 1.5; }
-  .level.hot { background: var(--mark); color: var(--mark-ink); border-color: var(--mark-ink); }
-  .skills p { font-size: 15.5px; color: var(--ink-soft); margin-top: 4px; }
+  /* ---------- Skills ---------- */
+  .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; list-style: none; }
+  .skills li { padding: 18px 0; border-top: 1px solid var(--line); }
+  .skills li:nth-child(-n + 2) { border-top: 0; padding-top: 0; }
+  .skills h3 { font-size: 17px; font-weight: 650; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .skills p { font-size: 15px; color: var(--ink-soft); margin-top: 4px; }
 
-  /* ---------- From my GitHub ---------- */
-  .repos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
-  .repos .listing h3 a { text-decoration: none; }
-  .repos .listing h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+  /* ---------- Experience ---------- */
+  .timeline { list-style: none; }
+  .timeline li { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 0 0 14px; }
+  .timeline li + li { border-top: 1px solid var(--line); padding-top: 14px; }
+  .timeline time { font-size: 14px; font-weight: 600; color: var(--ink-faint); padding-top: 1px; }
+  .timeline p { max-width: 68ch; color: var(--ink-soft); }
+  .timeline p strong { color: var(--ink); font-weight: 600; }
 
-  /* ---------- Experience as dated notices, dates hanging in the margin ---------- */
-  .notices { list-style: none; }
-  .notices li { display: grid; grid-template-columns: 130px 1fr; gap: 22px; padding: 12px 0; border-top: 1px solid var(--rule); }
-  .notices li:first-child { border-top: 3px solid var(--rule); }
-  .notices time { font-family: var(--head); font-stretch: 85%; font-weight: 800; font-size: 15px; padding-top: 2px; }
-  .notices p { max-width: 75ch; }
-
-  /* ---------- Contact: a second boxed ad ---------- */
-  .contact { border: 5px solid var(--rule); display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; padding: 30px; align-items: center; }
-  .contact h2 { font-family: var(--head); font-stretch: 60%; font-weight: 900; font-size: clamp(44px, 6vw, 72px); text-transform: uppercase; line-height: 0.9; margin-bottom: 14px; }
-  .contact p { color: var(--ink-soft); max-width: 50ch; }
+  /* ---------- Contact ---------- */
+  .contact { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 48px; align-items: center; background: var(--ink); color: var(--paper); border-radius: 22px; padding: 56px; margin-top: 24px; scroll-margin-top: 88px; }
+  .contact h2 { font: 600 clamp(40px, 5.4vw, 64px)/1 var(--serif); letter-spacing: -0.03em; }
+  .contact p { color: color-mix(in srgb, var(--paper) 78%, var(--ink)); margin-top: 16px; max-width: 52ch; }
   .reply { display: flex; flex-direction: column; gap: 10px; }
   .reply a {
-    display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
-    border: 3px solid var(--rule); padding: 12px 16px; text-decoration: none;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: 16px 20px; border-radius: 12px; text-decoration: none;
+    border: 1px solid color-mix(in srgb, var(--paper) 22%, var(--ink));
+    transition: background-color 160ms ease-out, border-color 160ms ease-out;
   }
-  .reply a:hover { background: var(--mark); color: var(--mark-ink); border-color: var(--mark-ink); }
-  .reply span:first-child { font-family: var(--head); font-stretch: 85%; font-weight: 800; text-transform: uppercase; font-size: 15px; }
-  .reply span:last-child { overflow-wrap: anywhere; text-align: right; }
+  .reply a:hover { background: color-mix(in srgb, var(--paper) 8%, var(--ink)); border-color: color-mix(in srgb, var(--paper) 45%, var(--ink)); }
+  .reply a:first-child { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .reply a:first-child:hover { background: color-mix(in srgb, var(--paper) 88%, var(--ink)); }
+  .reply span:first-child { font-weight: 600; }
+  .reply span:last-child { font-size: 15px; opacity: 0.85; overflow-wrap: anywhere; text-align: right; }
 
-  footer {
-    margin-top: 56px; padding: 18px 0 40px; border-top: 4px solid var(--rule);
-    font-family: var(--head); font-stretch: 85%; font-weight: 600; font-size: 13px; text-transform: uppercase;
-    display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  footer { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 28px 0 48px; font-size: 13.5px; color: var(--ink-faint); }
+
+  /* ---------- One authored moment: the intro settles in on load ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    .intro > * { animation: settle 700ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .intro > :nth-child(2) { animation-delay: 120ms; }
+    @keyframes settle { from { opacity: 0; transform: translateY(14px); filter: blur(4px); } }
   }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
   /* ---------- Responsive ---------- */
-  @media (max-width: 1020px) {
-    .front-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .ad { grid-column: 1 / -1; margin: 0 6px 18px; }
+  @media (max-width: 960px) {
+    .intro { grid-template-columns: 1fr; gap: 40px; padding: 64px 0 56px; align-items: start; }
+    section { grid-template-columns: 1fr; gap: 24px; padding: 56px 0; }
+    .side { position: static; }
+    .contact { grid-template-columns: 1fr; padding: 40px; gap: 32px; }
   }
-  @media (max-width: 760px) {
-    .wrap { padding: 0 18px; }
+  @media (max-width: 720px) {
+    .wrap { padding: 0 20px; }
     nav li:not(.keep) { display: none; }
-    .front-grid, .repos { grid-template-columns: 1fr; gap: 0; }
-    .ad { margin: 10px 4px 26px; padding: 20px; }
-    .ring { inset: -18px -14px; width: calc(100% + 28px); height: calc(100% + 36px); }
-    .path { grid-template-columns: 1fr; }
-    .stage + .stage { border-left: 0; border-top: 3px solid var(--rule); }
-    .skills { columns: 1; }
-    .notices li { grid-template-columns: 1fr; gap: 2px; }
-    .contact { grid-template-columns: 1fr; padding: 22px; }
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .ring path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: circle-it 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.35s forwards; }
-    @keyframes circle-it { to { stroke-dashoffset: 0; } }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
+    .work, .skills, .repos, .path { grid-template-columns: 1fr; }
+    .project:nth-child(n + 2) { border-top: 1px solid var(--line); padding-top: 28px; }
+    .project { padding-bottom: 28px; }
+    .skills li:nth-child(2) { border-top: 1px solid var(--line); padding-top: 18px; }
+    .timeline li { grid-template-columns: 1fr; gap: 2px; }
+    .facts { padding: 4px 18px; }
+    .facts div { grid-template-columns: 92px 1fr; gap: 12px; }
+    .contact { padding: 28px 22px; border-radius: 18px; }
+    .reply a { flex-wrap: wrap; }
+    .reply span:last-child { text-align: left; }
   }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap mast">
-    <a class="monogram" href="#top">achal.</a>
+    <a class="monogram" href="#top" aria-label="Achal Rajyaguru, back to top">achal<span>.</span></a>
     <nav aria-label="Sections">
       <ul>
+        <li><a href="#work">Projects</a></li>
         <li><a href="#path">Path</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#runs">Projects</a></li>
         <li><a href="#logs">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li class="keep"><a class="nav-resume" href="resume.pdf" download>Resume.pdf</a></li>
+        <li class="keep"><a class="btn" href="resume.pdf" download>Resume</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="top">
-  <div class="wrap front">
-    <div class="bar"><h2>Situations Wanted</h2><small>Toronto · Greater Toronto Area · Remote, Canada</small></div>
+<main id="main">
+  <div class="wrap" id="top">
 
-    <div class="front-grid">
-      <div class="ad">
-        <!-- pathLength=1 lets the CSS draw the ring regardless of its size -->
-        <svg class="ring" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path pathLength="1" d="M8 10 C30 1, 78 2, 95 9 C100 30, 99 74, 93 92 C70 99, 26 99, 6 93 C1 72, 0 30, 6 13 C9 8, 16 6, 22 5"/>
-        </svg>
-        <p class="cat">Data Engineering · Analytics</p>
-        <h1>Achal<br>Rajyaguru</h1>
-        <p class="role">Data Engineer · Toronto, ON · Open to work</p>
+    <div class="intro">
+      <div>
+        <p class="status">Open to work · available immediately</p>
+        <h1>Achal Rajyaguru</h1>
+        <p class="role">Data Engineer · Toronto, ON</p>
         <p class="lede">
           A software engineer who kept specializing in the data layer: three years of full-stack and backend
           work, from a production job marketplace serving 1,500+ users to enterprise systems for oil and gas.
           The common thread was always <strong>the data</strong>. Now I'm making it the whole job.
         </p>
-        <p class="facts">SQL · Python · Node.js · AWS · Docker · Terraform certified<br>Canadian PR, no sponsorship required · available immediately</p>
         <div class="actions">
-          <a class="btn" href="resume.pdf" download>Download resume</a>
-          <a class="btn btn-line" href="mailto:rajyaguruachal@gmail.com?subject=Data%20role">rajyaguruachal@gmail.com</a>
+          <a class="btn" href="resume.pdf" download>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>
+            Download resume
+          </a>
+          <a class="btn btn-quiet" href="mailto:rajyaguruachal@gmail.com?subject=Data%20role">rajyaguruachal@gmail.com</a>
         </div>
       </div>
 
-      <div id="runs">
-        <h2 class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Projects</h2>
-        <article class="listing current">
-          <p class="kind"><span>Data engineering</span><span>in progress</span></p>
+      <dl class="facts" aria-label="At a glance">
+        <div><dt>Looking for</dt><dd>Data engineering and analytics roles</dd></div>
+        <div><dt>Location</dt><dd>Toronto · Greater Toronto Area · Remote, Canada</dd></div>
+        <div><dt>Experience</dt><dd>3 years of full-stack and backend engineering</dd></div>
+        <div><dt>Stack</dt><dd>SQL · Python · Node.js · AWS · Docker</dd></div>
+        <div><dt>Certified</dt><dd>HashiCorp Terraform Associate</dd></div>
+        <div><dt>Work status</dt><dd>Authorized to work in Canada, no sponsorship required</dd></div>
+      </dl>
+    </div>
+
+    <section id="work" aria-labelledby="work-h">
+      <div class="side"><h2 id="work-h">Selected work</h2><p>Each one led by its outcome.</p></div>
+      <div class="work">
+        <article class="project">
+          <p class="project-head"><span>Data engineering</span><span class="tag now">In progress</span></p>
           <h3>Hotel Operations Analytics Platform</h3>
           <p class="outcome">End to end: star schema, versioned SQL transformations, Power BI dashboard.</p>
-          <p>Raw hotel operations data modeled into a documented star schema, transformed with tested, version-controlled SQL, and served through a Power BI semantic model with a dashboard structured KPIs first, then drivers, then details.</p>
-          <p class="stack">SQL · data modeling · Power BI</p>
-          <p class="note">building in public · repo link coming with v1</p>
+          <p class="desc">Raw hotel operations data modeled into a documented star schema, transformed with tested, version-controlled SQL, and served through a Power BI semantic model with a dashboard structured KPIs first, then drivers, then details.</p>
+          <p class="meta"><b>SQL · data modeling · Power BI</b> · building in public · repo link coming with v1</p>
         </article>
-        <article class="listing">
-          <p class="kind"><span>Enterprise backend</span><span>shipped</span></p>
+        <article class="project">
+          <p class="project-head"><span>Enterprise backend</span><span class="tag">Shipped</span></p>
           <h3>Industrial Data Platform</h3>
           <p class="outcome">Cut computation time from minutes to 10 seconds for 3,000+ users.</p>
-          <p>Replaced a fragmented Excel workflow with a centralized system for an oil and gas manufacturing client. Built the formula evaluation engine in C# and designed the MS SQL Server database behind it.</p>
-          <p class="stack">C# · MS SQL Server · .NET</p>
-          <p class="note">client work · happy to walk through the architecture</p>
+          <p class="desc">Replaced a fragmented Excel workflow with a centralized system for an oil and gas manufacturing client. Built the formula evaluation engine in C# and designed the MS SQL Server database behind it.</p>
+          <p class="meta"><b>C# · MS SQL Server · .NET</b> · client work · happy to walk through the architecture</p>
         </article>
-      </div>
-
-      <div>
-        <article class="listing">
-          <p class="kind"><span>Full-stack</span><span>in production</span></p>
+        <article class="project">
+          <p class="project-head"><span>Full-stack</span><span class="tag">In production</span></p>
           <h3>Job Marketplace Platform</h3>
           <p class="outcome">1,500+ active users in production.</p>
-          <p>Search, filter, and pagination APIs over MongoDB, JWT authentication with role-based access for candidates, recruiters, and admins, and automated testing with Vitest, Playwright, and axe-core.</p>
-          <p class="stack">Node.js · MongoDB · React</p>
-          <p class="note">production system · proprietary codebase</p>
+          <p class="desc">Search, filter, and pagination APIs over MongoDB, JWT authentication with role-based access for candidates, recruiters, and admins, and automated testing with Vitest, Playwright, and axe-core.</p>
+          <p class="meta"><b>Node.js · MongoDB · React</b> · production system · proprietary codebase</p>
         </article>
-        <article class="listing">
-          <p class="kind"><span>ML pipeline</span><span>shipped</span></p>
+        <article class="project">
+          <p class="project-head"><span>ML pipeline</span><span class="tag">Shipped</span></p>
           <h3>Predictive Maintenance</h3>
           <p class="outcome">91 percent failure-prediction accuracy on 15,000+ records.</p>
-          <p>End-to-end ML pipeline predicting industrial equipment failure from multi-year time-series data. XGBoost across 25 features, SMOTE for class imbalance. Preprocessing and feature engineering were most of the work, which is usually the truth.</p>
-          <p class="stack">Python · XGBoost · feature engineering</p>
-          <p class="note">university research project</p>
+          <p class="desc">End-to-end ML pipeline predicting industrial equipment failure from multi-year time-series data. XGBoost across 25 features, SMOTE for class imbalance. Preprocessing and feature engineering were most of the work, which is usually the truth.</p>
+          <p class="meta"><b>Python · XGBoost · feature engineering</b> · university research project</p>
         </article>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <section id="path">
-    <div class="wrap">
-      <div class="bar"><h2>Career Path</h2><small>2017 – present</small></div>
-      <div class="path">
-        <div class="stage">
+    <section id="path" aria-labelledby="path-h">
+      <div class="side"><h2 id="path-h">Career path</h2><p>2017 – present</p></div>
+      <ol class="path">
+        <li class="stage">
           <time>2017 – 2023</time>
           <h3>Education</h3>
-          <div class="edu">
-            <p><b>M.S. Computer Engineering</b>San Jose State University · San Jose, CA, USA · 2021 – 2023</p>
-            <p><b>B.Tech Computer Engineering</b>Charusat · Anand, India · 2017 – 2021</p>
-          </div>
-        </div>
-        <div class="stage">
+          <p><b>M.S. Computer Engineering</b>San Jose State University · San Jose, CA, USA · 2021 – 2023</p>
+          <p><b>B.Tech Computer Engineering</b>Charusat · Anand, India · 2017 – 2021</p>
+        </li>
+        <li class="stage">
           <time>2019 – 2026</time>
           <h3>Software Engineering</h3>
           <p>Full-stack engineer at Celandyne Software Solutions. Earlier: enterprise backend at L&amp;T Technology Services and a machine learning research assistantship.</p>
-        </div>
-        <div class="stage now">
+        </li>
+        <li class="stage now">
           <time>2026 – present · current</time>
           <h3>Data Engineering</h3>
           <p>SQL-first. Building data pipelines and the projects above. Based in Toronto, open to work.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        </li>
+      </ol>
+    </section>
 
-  <section id="skills">
-    <div class="wrap">
-      <div class="bar"><h2>Skills</h2><small>Six lines, most used first</small></div>
+    <section id="skills" aria-labelledby="skills-h">
+      <div class="side"><h2 id="skills-h">Skills</h2><p>Six lines, most used first</p></div>
       <ul class="skills">
         <li>
-          <h3>SQL <span class="level hot">primary</span></h3>
+          <h3>SQL <span class="tag now">Primary</span></h3>
           <p>PostgreSQL, MySQL, MS SQL Server. Designed and maintained production schemas; currently deepening window functions, CTEs, and query optimization.</p>
         </li>
         <li>
-          <h3>Data Modeling &amp; BI <span class="level hot">building</span></h3>
+          <h3>Data Modeling &amp; BI <span class="tag now">Building</span></h3>
           <p>Star schemas, facts and dimensions, semantic models. Power BI and DAX hands-on through the analytics platform project above.</p>
         </li>
         <li>
-          <h3>Python <span class="level">core</span></h3>
+          <h3>Python <span class="tag">Core</span></h3>
           <p>ML pipelines with XGBoost, SMOTE, feature engineering, and data preprocessing on multi-year time-series data. Plus scripting and automation.</p>
         </li>
         <li>
-          <h3>Cloud &amp; DevOps <span class="level hot">certified</span></h3>
+          <h3>Cloud &amp; DevOps <span class="tag now">Certified</span></h3>
           <p>AWS, Docker, Kubernetes, Terraform (HashiCorp Certified Terraform Associate), CI/CD with Jenkins, GitHub Actions, and GitLab CI.</p>
         </li>
         <li>
-          <h3>Backend <span class="level">core</span></h3>
+          <h3>Backend <span class="tag">Core</span></h3>
           <p>Node.js/Express, REST APIs, microservices, JWT auth, and system design. Java and C# in enterprise settings, TypeScript and React on the front.</p>
         </li>
         <li>
-          <h3>Databases <span class="level">core</span></h3>
+          <h3>Databases <span class="tag">Core</span></h3>
           <p>MongoDB and Redis in production: search, filtering, and pagination APIs over large collections. Monitoring with ELK Stack and Prometheus.</p>
         </li>
       </ul>
-    </div>
-  </section>
+    </section>
 
-  <section id="github">
-    <div class="wrap">
-      <div class="bar"><h2>From my GitHub</h2><small><a href="https://github.com/achalrajyaguru">github.com/achalrajyaguru</a></small></div>
+    <section id="github" aria-labelledby="github-h">
+      <div class="side"><h2 id="github-h">From my GitHub</h2><p><a href="https://github.com/achalrajyaguru">github.com/achalrajyaguru</a></p></div>
       <div class="repos">
-        <article class="listing">
-          <p class="kind"><span>C++17 · CMake</span><span>open source</span></p>
-          <h3><a href="https://github.com/achalrajyaguru/Banking-Management-System-CPP">Banking Management System</a></h3>
+        <article class="project">
+          <p class="project-head"><span>C++17 · CMake</span><span class="tag">Open source</span></p>
+          <h3><a href="https://github.com/achalrajyaguru/Banking-Management-System-CPP">Banking Management System<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></h3>
           <p class="outcome">A college project rebuilt properly: customers, accounts, transfers and a command-line interface.</p>
-          <p>Money kept in integer cents, file storage with atomic saves, and a test suite that runs on Linux, macOS and Windows in GitHub Actions.</p>
-          <p class="stack">C++ · CMake · CTest · GitHub Actions</p>
+          <p class="desc">Money kept in integer cents, file storage with atomic saves, and a test suite that runs on Linux, macOS and Windows in GitHub Actions.</p>
+          <p class="meta"><b>C++ · CMake · CTest · GitHub Actions</b></p>
         </article>
-        <article class="listing">
-          <p class="kind"><span>Static site · Node</span><span>open source</span></p>
-          <h3><a href="https://github.com/achalrajyaguru/IT-Training-Institute-Website">IT Training Institute Website</a></h3>
+        <article class="project">
+          <p class="project-head"><span>Static site · Node</span><span class="tag">Open source</span></p>
+          <h3><a href="https://github.com/achalrajyaguru/IT-Training-Institute-Website">IT Training Institute Website<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></h3>
           <p class="outcome">An old Bootstrap page turned into a full site for a training institute.</p>
-          <p>Course catalog generated from one JSON file by a small custom build, with link, HTML and content checks running in CI on every pull request.</p>
-          <p class="stack">JavaScript · Node.js · Bootstrap · CI</p>
+          <p class="desc">Course catalog generated from one JSON file by a small custom build, with link, HTML and content checks running in CI on every pull request.</p>
+          <p class="meta"><b>JavaScript · Node.js · Bootstrap · CI</b></p>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="logs">
-    <div class="wrap">
-      <div class="bar"><h2>Experience</h2><small>Newest first</small></div>
-      <ol class="notices">
-        <li><time>2026-07</time><p>Relocated to Toronto, Canada as a permanent resident. Began focused transition into data engineering, SQL first.</p></li>
-        <li><time>2023–2026</time><p>Software Engineer, Celandyne Software Solutions, San Jose, CA. Full-stack development on a production job marketplace platform serving 1,500+ users.</p></li>
-        <li><time>2022–2023</time><p>Built Ice Breaker, a social matching platform used by 350+ SJSU students, processing WiFi access point data into dynamic match suggestions.</p></li>
-        <li><time>2021–2023</time><p>M.S. Computer Engineering, San Jose State University, San Jose, CA, USA.</p></li>
-        <li><time>2021</time><p>Undergraduate machine learning research assistant, Charusat. Predictive maintenance pipeline for industrial equipment.</p></li>
-        <li><time>2019</time><p>Software engineering intern, Larsen &amp; Toubro Technology Services. Backend and MS SQL Server database work on enterprise manufacturing software for 3,000+ users.</p></li>
-        <li><time>2017–2021</time><p>B.Tech Computer Engineering, Charotar University of Science and Technology, Anand, Gujarat, India.</p></li>
+    <section id="logs" aria-labelledby="logs-h">
+      <div class="side"><h2 id="logs-h">Experience</h2><p>Newest first</p></div>
+      <ol class="timeline">
+        <li><time>2026-07</time><p><strong>Relocated to Toronto, Canada as a permanent resident.</strong> Began focused transition into data engineering, SQL first.</p></li>
+        <li><time>2023 – 2026</time><p><strong>Software Engineer, Celandyne Software Solutions</strong>, San Jose, CA. Full-stack development on a production job marketplace platform serving 1,500+ users.</p></li>
+        <li><time>2022 – 2023</time><p><strong>Built Ice Breaker</strong>, a social matching platform used by 350+ SJSU students, processing WiFi access point data into dynamic match suggestions.</p></li>
+        <li><time>2021 – 2023</time><p><strong>M.S. Computer Engineering</strong>, San Jose State University, San Jose, CA, USA.</p></li>
+        <li><time>2021</time><p><strong>Undergraduate machine learning research assistant</strong>, Charusat. Predictive maintenance pipeline for industrial equipment.</p></li>
+        <li><time>2019</time><p><strong>Software engineering intern, Larsen &amp; Toubro Technology Services.</strong> Backend and MS SQL Server database work on enterprise manufacturing software for 3,000+ users.</p></li>
+        <li><time>2017 – 2021</time><p><strong>B.Tech Computer Engineering</strong>, Charotar University of Science and Technology, Anand, Gujarat, India.</p></li>
       </ol>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>Open to data roles.</h2>
-          <p>Data engineer and analytics positions in the Greater Toronto Area or remote across Canada. Canadian permanent resident, no sponsorship required, available immediately. Fluent in English, Hindi, and Gujarati. If you have messy data and real deadlines, we should talk.</p>
-        </div>
-        <div class="reply">
-          <a href="resume.pdf" download><span>Resume</span><span>download pdf</span></a>
-          <a href="mailto:rajyaguruachal@gmail.com?subject=Data%20role"><span>Email</span><span>rajyaguruachal@gmail.com</span></a>
-          <a href="https://linkedin.com/in/achalrajyaguru"><span>LinkedIn</span><span>/in/achalrajyaguru</span></a>
-        </div>
+    <div class="contact" id="contact">
+      <div>
+        <h2>Open to data roles.</h2>
+        <p>Data engineer and analytics positions in the Greater Toronto Area or remote across Canada. Authorized to work in Canada, no sponsorship required, available immediately. Fluent in English, Hindi, and Gujarati. If you have messy data and real deadlines, we should talk.</p>
       </div>
-
-      <footer>
-        <span>© 2026 Achal Rajyaguru · Toronto, ON</span>
-        <span>No trackers. No cookies. One page.</span>
-      </footer>
+      <div class="reply">
+        <a href="resume.pdf" download><span>Resume</span><span>Download PDF</span></a>
+        <a href="mailto:rajyaguruachal@gmail.com?subject=Data%20role"><span>Email</span><span>rajyaguruachal@gmail.com</span></a>
+        <a href="https://linkedin.com/in/achalrajyaguru"><span>LinkedIn</span><span>/in/achalrajyaguru</span></a>
+      </div>
     </div>
-  </section>
+
+    <footer>
+      <span>© 2026 Achal Rajyaguru · Toronto, ON</span>
+      <span>No trackers. No cookies. One page.</span>
+    </footer>
+  </div>
 </main>
 
 </body>
