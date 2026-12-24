@@ -78,7 +78,7 @@
   .wrap { max-width: 1160px; margin: 0 auto; padding: 0 40px; }
   .skip { position: absolute; left: -9999px; }
   .skip:focus { left: 16px; top: 12px; z-index: 50; background: var(--sheet); padding: 8px 12px; }
-  .figs b, .rail li { font-variant-numeric: tabular-nums; }
+  .rail li { font-variant-numeric: tabular-nums; }
   .ico { width: 16px; height: 16px; flex: none; }
 
   /* ---------- Masthead ---------- */
@@ -171,12 +171,16 @@
   .proj .what { margin-top: 6px; font-size: 15.5px; color: var(--ink-2); }
   .figs { list-style: none; margin-top: 16px; border-top: 1px solid var(--rule); }
   .figs li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; color: var(--ink-3); }
-  .figs b { font-size: 17px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .figs b { font-size: 17px; font-weight: 700; color: var(--ink); text-align: right; min-width: 0; }
+  .figs span { flex: none; }
   .stack { margin-top: 14px; font-size: 13.5px; color: var(--ink-3); }
   .links { margin-top: auto; padding-top: 16px; display: flex; gap: 16px; font-size: 14.5px; font-weight: 600; }
   .links a { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: var(--done); }
   .links a:hover { text-decoration: underline; }
   .links svg { width: 14px; height: 14px; }
+  .projects.data { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .group { font-size: 15px; font-weight: 650; color: var(--ink-3); margin: 0 0 14px; }
+  .projects + .group { margin-top: 40px; }
   .more { margin-top: 18px; font-size: 15px; color: var(--ink-3); }
 
   /* Skills: a two-column ledger */
@@ -233,7 +237,7 @@
   @media (max-width: 720px) {
     .wrap { padding: 0 20px; }
     nav li:not(.keep) { display: none; }
-    .projects, .ledger, .creds { grid-template-columns: 1fr; }
+    .projects, .projects.data, .ledger, .creds { grid-template-columns: 1fr; }
     .stop { grid-template-columns: 26px minmax(0, 1fr); gap: 0 14px; }
     .stop > time { grid-column: 2; grid-row: 1; padding-top: 0; }
     .stop .line { grid-column: 1; grid-row: 1 / span 2; }
@@ -360,47 +364,71 @@
     </section>
 
     <section id="projects" aria-labelledby="projects-h">
-      <div class="side"><h2 id="projects-h">Projects</h2><p>Public code, real data, tests</p></div>
+      <div class="side"><h2 id="projects-h">Projects</h2><p>Every one has a live demo or report you can open</p></div>
       <div>
-        <div class="projects">
+        <h3 class="group">Data and analytics</h3>
+        <div class="projects data">
           <article class="proj now">
             <p class="proj-top"><span>SQL · dbt · DuckDB · Python</span><span class="state">In progress</span></p>
             <h3>Crawl Cost</h3>
             <p class="what">A data pipeline that sorts website traffic into humans, AI crawlers, scrapers and attackers, and estimates what each one costs.</p>
-            <ul class="figs">
-              <li>Log lines classified <b>2.6M</b></li>
-              <li>Accuracy by request volume <b>99%</b></li>
-              <li>Automated data tests <b>63</b></li>
-            </ul>
-            <p class="stack">Synthetic server logs · Dec 2026 – Present</p>
-            <p class="links"><a href="https://github.com/achalrajyaguru/crawl-cost">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+            <ul class="figs"><li><span>Log lines classified</span> <b>2.6M</b></li><li><span>Accuracy by request volume</span> <b>99%</b></li><li><span>Automated data tests</span> <b>63</b></li></ul>
+            <p class="stack">Runs in the browser on DuckDB-WASM · Dec 2026 – Present</p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/crawl-cost/">Live demo<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/crawl-cost">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
           </article>
           <article class="proj">
             <p class="proj-top"><span>Python · SQL · SQLite · scikit-learn</span><span class="state">Live</span></p>
             <h3>ZoRecc</h3>
             <p class="what">Scores Bangalore neighbourhoods and cuisines to show where to open a restaurant and what to serve.</p>
-            <ul class="figs">
-              <li>Zomato rows cleaned <b>51,717</b></li>
-              <li>Unique restaurants <b>12,499</b></li>
-              <li>Areas × cuisines scored <b>45 × 49</b></li>
-            </ul>
+            <ul class="figs"><li><span>Zomato rows cleaned</span> <b>51,717</b></li><li><span>Unique restaurants</span> <b>12,499</b></li><li><span>Areas × cuisines scored</span> <b>45 × 49</b></li></ul>
             <p class="stack">Interactive dashboard · 2020, rebuilt 2026</p>
-            <p class="links"><a href="https://achalrajyaguru.github.io/ZoRecc/">Dashboard<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/ZoRecc">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/ZoRecc/">Live dashboard<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/ZoRecc">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
           </article>
+          <article class="proj">
+            <p class="proj-top"><span>Python · scikit-learn · JavaScript</span><span class="state">Live</span></p>
+            <h3>HumAIn Tag Classifier</h3>
+            <p class="what">Predicts the tags a Stack Exchange question should be filed under, with the model running right in the page.</p>
+            <ul class="figs"><li><span>Held-out questions</span> <b>7,049</b></li><li><span>Micro-F1 vs baseline</span> <b>0.54 vs 0.18</b></li><li><span>Model size in browser</span> <b>1.6 MB</b></li></ul>
+            <p class="stack">Built for TCS HumAIn · 2020, rebuilt 2026</p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/HumAIn-Taxonomy-Classification/">Live demo<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/HumAIn-Taxonomy-Classification">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+          </article>
+          <article class="proj">
+            <p class="proj-top"><span>Python · pandas · scikit-learn · Jupyter</span><span class="state">Report</span></p>
+            <h3>Mortgage Loan Analytics</h3>
+            <p class="what">A NY/NJ mortgage bank's loan applications set next to interest rates, to forecast demand and explain what moves it.</p>
+            <ul class="figs"><li><span>Loan applications</span> <b>2,501</b></li><li><span>Period</span> <b>Oct 2014 – Dec 2018</b></li><li><span>Methods</span> <b>Bootstrap CI, AR forecast</b></li></ul>
+            <p class="stack">Data science capstone · 2020</p>
+            <p class="links"><a href="https://github.com/achalrajyaguru/Mortgage-Loan-Analytics/blob/main/reports/Capstone%20final%20report.pdf">Final report<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/Mortgage-Loan-Analytics">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+          </article>
+        </div>
+        <h3 class="group">Also built</h3>
+        <div class="projects">
           <article class="proj">
             <p class="proj-top"><span>React · TypeScript · Node.js · MongoDB</span><span class="state">Live</span></p>
             <h3>Ice Breaker</h3>
             <p class="what">A master's project, built by 3 people, that matches students who are free on campus at the same time.</p>
-            <ul class="figs">
-              <li>Data <b>Real SJSU classes</b></li>
-              <li>API security <b>JWT + bcrypt</b></li>
-              <li>Team <b>3</b></li>
-            </ul>
+            <ul class="figs"><li><span>Data</span> <b>Real SJSU classes</b></li><li><span>API security</span> <b>JWT + bcrypt</b></li></ul>
             <p class="stack">Full-stack web app · 2023, rebuilt 2026</p>
-            <p class="links"><a href="https://achalrajyaguru.github.io/ice-breaker/">Demo<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/ice-breaker">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/ice-breaker/">Live demo<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/ice-breaker">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+          </article>
+          <article class="proj">
+            <p class="proj-top"><span>React · TypeScript · Vite</span><span class="state">Live</span></p>
+            <h3>Inscribed Squares</h3>
+            <p class="what">Draw any closed loop and it finds the squares inscribed in it: an interactive take on the square peg problem.</p>
+            <ul class="figs"><li><span>Input</span> <b>Mouse, touch or pen</b></li><li><span>Tested</span> <b>CI on every push</b></li></ul>
+            <p class="stack">Interactive geometry · 2026</p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/Inscribed-Squares/">Live demo<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/Inscribed-Squares">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
+          </article>
+          <article class="proj">
+            <p class="proj-top"><span>JavaScript · Node.js · Bootstrap</span><span class="state">Live</span></p>
+            <h3>IT Training Institute</h3>
+            <p class="what">A full website for a training institute: course catalog, corporate training, campus programs and an enquiry form.</p>
+            <ul class="figs"><li><span>Pages built from one config</span> <b>20</b></li><li><span>Checks in CI</span> <b>Links, HTML, tests</b></li></ul>
+            <p class="stack">Static site · rebuilt 2026</p>
+            <p class="links"><a href="https://achalrajyaguru.github.io/IT-Training-Institute-Website/">Live site<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a><a href="https://github.com/achalrajyaguru/IT-Training-Institute-Website">Code<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></p>
           </article>
         </div>
-        <p class="more">More on <a href="https://github.com/achalrajyaguru">github.com/achalrajyaguru</a>, including mortgage loan analytics and tested Terraform on AWS.</p>
+        <p class="more">Also on <a href="https://github.com/achalrajyaguru">GitHub</a>: tested Terraform for a load-balanced AWS web tier, and a C++17 banking system. Both run from the command line, so they have code and tests rather than a web demo.</p>
       </div>
     </section>
 
